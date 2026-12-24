@@ -124,6 +124,6 @@ Potential extensions to this project include:
 
 ---
 
-**Author:** Inès-Nissi Diakiese Nzinga
+**Author:** Inès-Nissi Diakiese Nzinga 
 **Project:** SQL Loan Portfolio Analysis  
 **Database:** MySQL

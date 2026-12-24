@@ -93,8 +93,8 @@ sql-loan-portfolio-analysis/
 
 - [x] Day 0 – Database setup and data generation.
 - [x] Day 1 – SQL basics: SELECT, WHERE, ORDER BY, LIMIT and DISTINCT.
-- [ ] Day 2 – Aggregations and GROUP BY.
-- [ ] Day 3 – JOINs.
+- [x] Day 2 – Aggregations and GROUP BY.
+- [x] Day 3 – JOINs.
 - [ ] Day 4 – CASE WHEN, NULLs and date functions.
 - [ ] Day 5 – Subqueries.
 - [ ] Day 6 – Common Table Expressions (CTEs).
